@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body onload="pokazTablice()">
+
+    <div id="przed"><h3></h3></div>
+    <div id="po"><h3><br><br><br></h3></div>
+
+    <script>
+        function pokazTablice() {
+            let kolory = ["Czerwony", "Zielony", "Niebieski", "Czarny"];
+            let div1 = document.getElementById("przed");
+            let div2 = document.getElementById("po");
+
+            for (let i = 0; i < kolory.length; i++) {
+                div1.innerHTML += "<p>" + kolory[i] + "</p>";
+            }
+
+            kolory.push("Fioletowy");
+            kolory.unshift("Biały");
+            kolory.pop();
+
+            for (let i = 0; i < kolory.length; i++) {
+                div2.innerHTML += "<p>" + kolory[i] + "</p>";
+            }
+        }
+    </script>
+
+</body>
+</html>
